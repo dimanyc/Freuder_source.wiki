@@ -44,5 +44,7 @@ App uses three models - `User`, `Filter` and `Message`, with the following assoc
 The `User` table records inherit data passed by Twitter API. For example, column `image_url` inherits the profile image URI passed by Twitter. 
 
 ### Front-end & UJS
-Freuder uses `Bootstrap 3.*` framework, enhanced with a few `UJS` calls.
+Freuder uses `Bootstrap 3.*` framework, enhanced with a few `UJS` calls. 
+`Filters` are referred to as `tags` on the front-end, because I couldn't find any good-looking filter icons.
+
 
