@@ -21,6 +21,9 @@ To create a filter,
 
 ![Filter Messages Button](https://raw.githubusercontent.com/dimanyc/Freuder_v2.0.1/master/app/assets/images/filter-messages-button-git.jpg)
 
+#### Sending a Tweet:
+
+Freuder also lets you send your tweets, via "New Tweet" tab. Just click on the tab, and enter your tweet text as you normally would, using your Twitter profile page. All characters, links and hashtags are allowed, but will not be hyperlinked and / or highlighted. 
  
 
 
