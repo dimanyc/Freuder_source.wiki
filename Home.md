@@ -6,7 +6,7 @@ Freuder parses user's timeline Tweets and allows filtration of messages based on
 
 ## Use / Flow:
 #### Initial load:
-Upon the initial load, user is prompted to connect to their Twitter account (via <tt>Twitter OAuth</tt> and <tt>Twitter API Gem</tt>). Once the connection is established, the app pulls user info and appends the params to the <tt>Users</tt> table. 
+Upon the initial load, user is prompted to connect to their Twitter account (via <tt>Twitter OAuth</tt> and <tt>Twitter API Gem</tt>). Once the connection is established, the app pulls user data and appends it to the <tt>Users</tt> table. 
 #### Pulling the Twitter Timeline:
 To pull the timeline, user can click on the "Refresh" button, located on the upper right part of the "All Messages" tab pane. 
 
