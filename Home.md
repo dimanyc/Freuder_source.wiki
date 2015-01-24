@@ -25,12 +25,24 @@ To create a filter,
 
 Freuder also lets you send your tweets, via "New Tweet" tab. Just click on the tab, and enter your tweet text as you normally would, using your Twitter profile page. All characters, links and hashtags are allowed, but will not be hyperlinked and / or highlighted. 
  
+## Specs:
 
+#### Gems and dependencies:
+Aside from the standard rails gem stack, Freuder uses `Twitter` gem to connect to Twitter API and `omniauth-twitter` gem to allow users use their Twitter login credentials. 
 
+#### Controllers & Class methods:
+* Parsing the user's timeline is ran by a class method called `refresh`, called by `messages_controller`.
+* Analysis of tweets against specified filters is happening in the `analyze` method, called by `messages_controller#analyze` action. 
 
+#### DB, Models and Associations:
+App uses three models - `User`, `Filter` and `Message`, with the following associations:
 
+* `User` has_many `Filters`
+* `Filters` belong to `Users`
+* `Messages` are polymorphic, referencing both `User` and `Filter` classes. 
 
+The `User` table records inherit data passed by Twitter API. For example, column `image_url` inherits the profile image URI passed by Twitter. 
 
+### Front-end & UJS
+Freuder uses `Bootstrap 3.*` framework, enhanced with a few `UJS` calls.
 
-
-#### Specs:
